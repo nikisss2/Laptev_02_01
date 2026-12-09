@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Mdk0103" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/bg_blue</item>
+        <item name="colorPrimaryDark">@color/bg_blue</item>
+        <item name="colorAccent">@color/btn_green</item>
+    </style>
+</resources>
